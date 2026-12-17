@@ -1,0 +1,9 @@
+{
+  "framework": null,
+  "rewrites": [
+    {
+      "source": "/api/hooks/shopify/:token",
+      "destination": "/api/shopify?token=:token"
+    }
+  ]
+}
